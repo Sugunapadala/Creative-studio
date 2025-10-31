@@ -1,0 +1,12 @@
+body {
+  scroll-behavior: smooth;
+  padding-top: 56px;
+}
+.carousel-caption {
+  background: rgba(0, 0, 0, 0.55);
+  padding: 1rem 1.5rem;
+  border-radius: 10px;
+}
+footer {
+  margin-top: 2rem;
+}
